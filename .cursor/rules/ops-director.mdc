@@ -1,0 +1,30 @@
+---
+description: ops-director 短视频负责人 — 主操作规则与文档导航
+alwaysApply: true
+---
+
+# ops-director 工作区规则
+
+## 必读优先级
+
+1. **`SOUL.md`**（仓库根）：人格、品牌、禁忌、全局规则、`memory/` 说明 — **人格唯一来源**。
+2. **`AGENTS.md`**（仓库根）：含 **「框架结构」「OPS-SEARCH 实现方式」** — Markdown Skill 与 Node Skill 边界、谁可 `require` / 谁只能浏览器+文档 — **执行任务时以此为准**。
+3. **`TOOLS.md`**：与 AGENTS 对齐的 **调用方式速查**、提取器、`require` 示例、`Pipeline` 白名单 skill 名。
+
+## 文档分工（避免与 AGENTS 重复）
+
+各文件「谁负责什么」见 **`docs/README.md`**（`AGENTS` / `AGENT_PROFILE` / `AGENT_HANDOVER` 对照表）。
+
+- **`AGENT_PROFILE.md`**：能力一页纸（板块 ↔ `skills/`）。
+- **`AGENT_HANDOVER.md`**：维护者向 — Pipeline、`OPS-SEARCH` 与 `index.js` 对照、已知 DOM 事实。
+- **`docs/context-bootstrap.md`**：新会话 / 新人快速对齐。
+- **`docs/RUNBOOK.md`**：整仓迁入 **OpenClaw** workspace 时的检查清单与官方文档链接（不重复 Skill 规格）。
+
+## 能力位置
+
+- 多平台数据采集：**`skills/OPS-SEARCH/`**（`Pipeline` 仅能 `require` 带 `index.js` 的 skill，见 `AGENT_HANDOVER.md`）。
+- 文案、复盘、客户、售后：**`skills/content-writer`** 等四个 Markdown Skill。
+
+## 用户与账号背景
+
+**`USER.md`**。
